@@ -1,0 +1,7 @@
+{
+  "name": "M. Griffin Plumbing",
+  "description": "Professional website for M. Griffin Plumbing in Victoria, BC.",
+  "requestFramePermissions": [],
+  "prompt": "",
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
